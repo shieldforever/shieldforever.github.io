@@ -173,6 +173,22 @@ Transactions on Architecture and Code Optimization</strong>
 
 --------
 
+<code style="color: #ffffff; background-color: #bd666d; font-size: 1.03em;"><b>AAAI 2027</b></code>
+<a href="https://www.lihaomin.com" style="color: #224b8d; "><strong>
+  MoG: Exploring Efficient 3D Gaussian Splatting with Mixture of Gaussians via Dynamic Routing</strong>
+</a>
+<br>
+<span >Bainian Liu=, <strong>Haomin Li=</strong>, Fangxin Liu, Bowen Zhu, Zongwu Wang, Chenyang Guan, Li Jiang, and Haibing Guan
+</span>
+<br>
+<span style=""><strong>
+41st AAAI Conference on Artificial Intelligence</strong>
+</span>
+<code style="color: black; background-color: #fafafa; font-size: 0.9em;"><b>CCF-A</b></code>
+<code style="color: black; background-color: #fafafa; font-size: 0.9em;"><b>AI Top Conf.</b></code>
+
+--------
+
 <code style="color: #ffffff; background-color: #bd666d; font-size: 1.03em;"><b>DAC 2023</b></code>
 <a href="https://ieeexplore.ieee.org/abstract/document/10247811" style="color: #224b8d; "><strong>
   HyperAttack: An Efficient Attack Framework for HyperDimensional Computing</strong>
@@ -186,24 +202,6 @@ Transactions on Architecture and Code Optimization</strong>
 </span>
 <code style="color: black; background-color: #fafafa; font-size: 0.9em;"><b>CCF-A</b></code>
 <code style="color: black; background-color: #fafafa; font-size: 0.9em;"><b>EDA Top Conf.</b></code>
-
---------
-
-<code style="color: #ffffff; background-color: #bd666d; font-size: 1.03em;"><b>SIGIR 2022</b></code>
-<a href="https://dl.acm.org/doi/abs/10.1145/3477495.3531761" style="color: #224b8d; "><strong>
-  L3E-HD: A Framework Enabling Efficient Ensemble in High-Dimensional Space for Language Tasks</strong>
-</a>
-<br>
-<span >Fangxin Liu, <strong>Haomin Li</strong>, Xiaokang Yang, and Li Jiang
-</span>
-<br>
-<span style=""><strong>
-45th International ACM SIGIR Conference on Research and Development in Information Retrieval </strong>
-</span>
-<code style="color: black; background-color: #fafafa; font-size: 0.9em;"><b>CCF-A</b></code>
-<code style="color: black; background-color: #fafafa; font-size: 0.9em;"><b>IR Top Conf.</b></code>
-
-[code](https://github.com/MXHX7199/SIGIR22-EnsembleHDC)
 
 --------
 
@@ -672,6 +670,25 @@ International Symposium on Advanced Parallel Processing Technologies</strong>
 </span>
 <!-- <code style="color: black; background-color: #fafafa; font-size: 0.9em;"><b>CCF-A</b></code>
 <code style="color: black; background-color: #fafafa; font-size: 0.9em;"><b>Computer Architecture Journal</b></code> -->
+
+--------
+
+<code style="color: #ffffff; background-color: #bd666d; font-size: 1.03em;"><b>SIGIR 2022</b></code>
+<a href="https://dl.acm.org/doi/abs/10.1145/3477495.3531761" style="color: #224b8d; "><strong>
+  L3E-HD: A Framework Enabling Efficient Ensemble in High-Dimensional Space for Language Tasks</strong>
+</a>
+<br>
+<span >Fangxin Liu, <strong>Haomin Li</strong>, Xiaokang Yang, and Li Jiang
+</span>
+<br>
+<span style=""><strong>
+45th International ACM SIGIR Conference on Research and Development in Information Retrieval </strong>
+</span>
+<code style="color: black; background-color: #fafafa; font-size: 0.9em;"><b>CCF-A</b></code>
+<code style="color: black; background-color: #fafafa; font-size: 0.9em;"><b>IR Top Conf.</b></code>
+
+[code](https://github.com/MXHX7199/SIGIR22-EnsembleHDC)
+
 
 --------
 
