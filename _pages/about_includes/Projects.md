@@ -1,4 +1,4 @@
- 🛠️ Projects 
+🛠️ Projects 
 -----------
 
 - [REACT-AE](https://github.com/K3mmywan/react): GPU-Native Memory-Efficient 3DGS Inference System, HPCA 2027, Artifact Evaluation.

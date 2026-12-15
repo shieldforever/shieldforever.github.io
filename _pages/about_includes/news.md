@@ -25,4 +25,3 @@
 - 2024.08:  🎉 Our papers "HyperFeel", "PAAP-HD", and "TEAS" have been accepted by ASP-DAC 2024!
 - 2023.07:  🎉 Our paper "HyperNode" has been accepted by ICCAD 2023! San Francisco Again ^_^!
 - 2023.02:  🎉 Our paper "HyperAttack" has been accepted by DAC 2023!
-
