@@ -174,7 +174,7 @@ Transactions on Architecture and Code Optimization</strong>
 --------
 
 <code style="color: #ffffff; background-color: #bd666d; font-size: 1.03em;"><b>AAAI 2027</b></code>
-<a href="https://www.lihaomin.com" style="color: #224b8d; "><strong>
+<a href="https://arxiv.org/abs/2612.16948" style="color: #224b8d; "><strong>
   MoG: Exploring Efficient 3D Gaussian Splatting with Mixture of Gaussians via Dynamic Routing</strong>
 </a>
 <br>
@@ -186,6 +186,11 @@ Transactions on Architecture and Code Optimization</strong>
 </span>
 <code style="color: black; background-color: #fafafa; font-size: 0.9em;"><b>CCF-A</b></code>
 <code style="color: black; background-color: #fafafa; font-size: 0.9em;"><b>AI Top Conf.</b></code>
+
+
+<a href="https://arxiv.org/abs/2612.16948" style="color: #7a2f9d; font-size: 1.05em;"><strong>
+  Arxiv Link </strong>
+</a>
 
 --------
 
