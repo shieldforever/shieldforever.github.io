@@ -82,7 +82,7 @@ You can also find my articles on <u><a href="https://scholar.google.com/citation
 --------
 
 <code style="color: #ffffff; background-color: #bd666d; font-size: 1.03em;"><b>TCAD 2026</b></code>
-<a href="https://www.lihaomin.com" style="color: #224b8d; "><strong> Look Once, Compute Less: A Spatio-Temporal Redundancy-Aware CIM Accelerator for Adaptive BEV Representation </strong>
+<a href="https://ieeexplore.ieee.org/document/11848984" style="color: #224b8d; "><strong> Look Once, Compute Less: A Spatio-Temporal Redundancy-Aware CIM Accelerator for Adaptive BEV Representation </strong>
 </a>
 <br>
 <span > <strong>Haomin Li</strong>, Fangxin Liu, Zongwu Wang, Ning Yang, Shiyuan Huang, Yilong Zhao, Chenyang Guan, Jian Liu, Xinran Liang, Li Jiang, and Haibing Guan
