@@ -23,6 +23,8 @@ redirect_from:
 
 {% include_relative about_includes/news.md %}
 
+{% include_relative about_includes/selected_publications %}
+
 {% include_relative about_includes/Projects.md %}
 
 💻Internships

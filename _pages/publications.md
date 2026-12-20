@@ -337,6 +337,10 @@ Transactions on Architecture and Code Optimization</strong>
 <a href="https://dl.acm.org/doi/10.1145/3658617.3697716" style="color: #224b8d; "><strong>
   NeuronQuant: Accurate and Efficient Post-Training Quantization for Spiking Neural Networks</strong>
 </a>
+&nbsp;&nbsp;
+<a href="https://github.com/shieldforever/NeuronQuant" style="color: #227d4b; font-size: 1.05em;"><strong>
+  Code for NeuronQuant</strong>
+</a>
 <br>
 <span ><strong>Haomin Li=</strong>, Fangxin Liu=, Zewen Sun, Zongwu Wang, Shiyuan Huang, Ning Yang, and Li Jiang
 </span>
@@ -346,10 +350,6 @@ Transactions on Architecture and Code Optimization</strong>
 </span>
 <code style="color: black; background-color: #fafafa; font-size: 0.9em;"><b>CCF-C</b></code>
 <code style="color: black; background-color: #fafafa; font-size: 0.9em;"><b>EDA Top Conf.</b></code>
-
-<a href="https://github.com/shieldforever/NeuronQuant" style="color: #227d4b; font-size: 1.05em;"><strong>
-  Code for NeuronQuant</strong>
-</a>
 
 --------
 
