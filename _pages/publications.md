@@ -16,6 +16,14 @@ You can also find my articles on <u><a href="https://scholar.google.com/citation
 <a href="https://ieeexplore.ieee.org/abstract/document/11408575" style="color: #224b8d; "><strong>
   REACT: Exploring Ockham's Razor for Efficient and Accurate 3DGS Compression with GPU-Native Video and Texture Components</strong>
 </a>
+&nbsp;&nbsp;
+<a href="https://github.com/K3mmywan/react" style="color: #227d4b; font-size: 1.05em;"><strong>
+  Code for REACT AE</strong>
+</a>
+&nbsp;&nbsp;
+<a href="https://github.com/shieldforever/REACT" style="color: #227d4b; font-size: 1.05em;"><strong>
+  Code for REACT</strong>
+</a>
 <br>
 <span ><strong>Haomin Li</strong>, Fangxin Liu, Bowen Zhu, Jingtao Chen, Zongwu Wang, Chenyang Guan, Zhuoran Song, Yu Feng, Liqiang Lu, Li Jiang, and Haibing Guan
 </span>
@@ -180,6 +188,10 @@ Transactions on Architecture and Code Optimization</strong>
 &nbsp;&nbsp;
 <a href="https://arxiv.org/abs/2612.16948" style="color: #7a2f9d; font-size: 1.05em;"><strong>
   Arxiv Link </strong>
+</a>
+&nbsp;&nbsp;
+<a href="https://github.com/QianQNanami/MoG" style="color: #227d4b; font-size: 1.05em;"><strong>
+  Code for MoG</strong>
 </a>
 <br>
 <span >Bainian Liu=, <strong>Haomin Li=</strong>, Fangxin Liu, Bowen Zhu, Zongwu Wang, Chenyang Guan, Li Jiang, and Haibing Guan
