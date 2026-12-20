@@ -63,8 +63,6 @@ You can also find my articles on <u><a href="https://scholar.google.com/citation
 <code style="color: black; background-color: #fafafa; font-size: 0.9em;"><b>CCF-A</b></code>
 <code style="color: black; background-color: #fafafa; font-size: 0.9em;"><b>Computer Architecture Top Conf.</b></code>
 
-
-
 --------
 
 <code style="color: #ffffff; background-color: #bd666d; font-size: 1.03em;"><b>ISCA 2025</b></code>
@@ -135,6 +133,14 @@ Transactions on Architecture and Code Optimization</strong>
 <a href="https://dl.acm.org/doi/10.1145/3770743.3803899" style="color: #224b8d; "><strong>
   GEMM-GS: Accelerating 3D Gaussian Splatting on Tensor Cores with GEMM-Compatible Blending</strong>
 </a>
+&nbsp;&nbsp;
+<a href="https://arxiv.org/abs/2604.02120" style="color: #7a2f9d; font-size: 1.05em;"><strong>
+  Arxiv Link </strong>
+</a>
+&nbsp;&nbsp;
+<a href="https://github.com/shieldforever/GEMM-GS" style="color: #227d4b; font-size: 1.05em;"><strong>
+  Code for GEMM-GS</strong>
+</a>
 <br>
 <span ><strong>Haomin Li</strong>, Bowen Zhu, Fangxin Liu, Zongwu Wang, Xinran Liang, Li Jiang, and Haibing Guan
 </span>
@@ -145,19 +151,15 @@ Transactions on Architecture and Code Optimization</strong>
 <code style="color: black; background-color: #fafafa; font-size: 0.9em;"><b>CCF-A</b></code>
 <code style="color: black; background-color: #fafafa; font-size: 0.9em;"><b>EDA Top Conf.</b></code>
 
-<a href="https://arxiv.org/abs/2604.02120" style="color: #7a2f9d; font-size: 1.05em;"><strong>
-  Arxiv Link </strong>
-</a>
-
-<a href="https://github.com/shieldforever/GEMM-GS" style="color: #7a2f9d; font-size: 1.05em;"><strong>
-  Code for GEMM-GS</strong>
-</a>
-
 --------
 
 <code style="color: #ffffff; background-color: #bd666d; font-size: 1.03em;"><b>DAC 2025</b></code>
 <a href="https://ieeexplore.ieee.org/document/11132815" style="color: #224b8d; "><strong>
   ALLMod: Exploring Area-Efficiency of LUT-based Large Number Modular Reduction via Hybrid Workloads</strong>
+</a>
+&nbsp;&nbsp;
+<a href="https://arxiv.org/abs/2503.15916" style="color: #7a2f9d; font-size: 1.05em;"><strong>
+  Arxiv Link </strong>
 </a>
 <br>
 <span >Fangxin Liu=, <strong>Haomin Li=</strong>, Zongwu Wang, Bo Zhang, Mingzhe Zhang, Shoumeng Yan, and Li Jiang
@@ -169,15 +171,15 @@ Transactions on Architecture and Code Optimization</strong>
 <code style="color: black; background-color: #fafafa; font-size: 0.9em;"><b>CCF-A</b></code>
 <code style="color: black; background-color: #fafafa; font-size: 0.9em;"><b>EDA Top Conf.</b></code>
 
-<a href="https://arxiv.org/abs/2503.15916" style="color: #7a2f9d; font-size: 1.05em;"><strong>
-  Arxiv Link </strong>
-</a>
-
 --------
 
 <code style="color: #ffffff; background-color: #bd666d; font-size: 1.03em;"><b>AAAI 2027</b></code>
 <a href="https://arxiv.org/abs/2612.16948" style="color: #224b8d; "><strong>
   MoG: Exploring Efficient 3D Gaussian Splatting with Mixture of Gaussians via Dynamic Routing</strong>
+</a>
+&nbsp;&nbsp;
+<a href="https://arxiv.org/abs/2612.16948" style="color: #7a2f9d; font-size: 1.05em;"><strong>
+  Arxiv Link </strong>
 </a>
 <br>
 <span >Bainian Liu=, <strong>Haomin Li=</strong>, Fangxin Liu, Bowen Zhu, Zongwu Wang, Chenyang Guan, Li Jiang, and Haibing Guan
@@ -188,11 +190,6 @@ Transactions on Architecture and Code Optimization</strong>
 </span>
 <code style="color: black; background-color: #fafafa; font-size: 0.9em;"><b>CCF-A</b></code>
 <code style="color: black; background-color: #fafafa; font-size: 0.9em;"><b>AI Top Conf.</b></code>
-
-
-<a href="https://arxiv.org/abs/2612.16948" style="color: #7a2f9d; font-size: 1.05em;"><strong>
-  Arxiv Link </strong>
-</a>
 
 --------
 
@@ -216,6 +213,10 @@ Transactions on Architecture and Code Optimization</strong>
 <a href="https://ieeexplore.ieee.org/document/11240736" style="color: #224b8d; "><strong>
   QUARK: Quantization-Enabled Circuit Sharing for Transformer Acceleration by Exploiting Common Patterns in Nonlinear Operations</strong>
 </a>
+&nbsp;&nbsp;
+<a href="https://arxiv.org/abs/2511.06767" style="color: #7a2f9d; font-size: 1.05em;"><strong>
+  Arxiv Link </strong>
+</a>
 <br>
 <span >Zhixiong Zhao=, <strong>Haomin Li=</strong>, Fangxin Liu, Yuncheng Lu, Zongwu Wang, Tao Yang, Haibing Guan, and Li Jiang
 </span>
@@ -225,10 +226,6 @@ Transactions on Architecture and Code Optimization</strong>
 </span>
 <code style="color: black; background-color: #fafafa; font-size: 0.9em;"><b>CCF-B</b></code>
 <code style="color: black; background-color: #fafafa; font-size: 0.9em;"><b>EDA Top Conf.</b></code>
-
-<a href="https://arxiv.org/abs/2511.06767" style="color: #7a2f9d; font-size: 1.05em;"><strong>
-  Arxiv Link </strong>
-</a>
 
 --------
 
@@ -251,8 +248,12 @@ Transactions on Architecture and Code Optimization</strong>
 <code style="color: #ffffff; background-color: #bd666d; font-size: 1.03em;"><b>DATE 2026</b></code>
 <!-- <code style="color: #376ac3; background-color: #fafafa; font-size: 0.9em;"><b>CCF-C, EDA Top Conf.</b></code> -->
 <!-- <code style="color: #376ac3; background-color: #fafafa; font-size: 0.9em;"><b>CCF-C, `EDA Top Conf`.</b></code> -->
-<a href="https://arxiv.org/abs/2511.03341" style="color: #224b8d; "><strong>
+<a href="https://ieeexplore.ieee.org/abstract/document/11539378" style="color: #224b8d; "><strong>
   LaMoS: Enabling Efficient Large Number Modular Multiplication through SRAM-based CiM Acceleration</strong>
+</a>
+&nbsp;&nbsp;
+<a href="https://arxiv.org/abs/2511.03341" style="color: #7a2f9d; font-size: 1.05em;"><strong>
+  Arxiv Link </strong>
 </a>
 <br>
 <span ><strong>Haomin Li</strong>, Fangxin Liu, Chenyang Guan, Zongwu Wang, Li Jiang, and Haibing Guan
@@ -263,10 +264,6 @@ Transactions on Architecture and Code Optimization</strong>
 </span>
 <code style="color: black; background-color: #fafafa; font-size: 0.9em;"><b>CCF-B</b></code>
 <code style="color: black; background-color: #fafafa; font-size: 0.9em;"><b>EDA Top Conf.</b></code>
-
-<a href="https://arxiv.org/abs/2511.03341" style="color: #7a2f9d; font-size: 1.05em;"><strong>
-  Arxiv Link </strong>
-</a>
 
 --------
 
@@ -338,7 +335,7 @@ Transactions on Architecture and Code Optimization</strong>
 <code style="color: black; background-color: #fafafa; font-size: 0.9em;"><b>CCF-C</b></code>
 <code style="color: black; background-color: #fafafa; font-size: 0.9em;"><b>EDA Top Conf.</b></code>
 
-<a href="https://github.com/shieldforever/NeuronQuant" style="color: #7a2f9d; font-size: 1.05em;"><strong>
+<a href="https://github.com/shieldforever/NeuronQuant" style="color: #227d4b; font-size: 1.05em;"><strong>
   Code for NeuronQuant</strong>
 </a>
 
