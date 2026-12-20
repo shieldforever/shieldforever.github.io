@@ -49,6 +49,7 @@ You can also find my articles on <u><a href="https://scholar.google.com/citation
 <a href="https://dl.acm.org/doi/10.1145/3676642.3736117" style="color: #224b8d; "><strong>
   ASDR: Exploiting <u>A</u>daptive <u>S</u>ampling and <u>D</u>ata <u>R</u>euse for CIM-based Instant Neural Rendering</strong>
 </a>
+&nbsp;&nbsp;
 <a href="https://arxiv.org/abs/2508.02304" style="color: #7a2f9d; font-size: 1.05em;"><strong>
   Arxiv Link </strong>
 </a>
