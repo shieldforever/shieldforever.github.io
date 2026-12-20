@@ -304,6 +304,22 @@ Transactions on Architecture and Code Optimization</strong>
 
 --------
 
+<code style="color: #ffffff; background-color: #bd666d; font-size: 1.03em;"><b>NPC 2026</b></code>
+<code style="color: #ffffff; background-color: #227d4b; font-size: 1.03em;"><b>Best Student Paper Award</b></code>
+<a href="https://link.springer.com/chapter/10.1007/978-3-032-46905-2_64" style="color: #224b8d; "><strong>
+  FALCON: Exploring Asynchronous Acceleration for Large Language Model Training on Heterogeneous GPU-CPU Systems</strong>
+</a>
+<br>
+<span ><strong>Haomin Li=</strong>, Fangxin Liu=, Zongwu Wang, Li Jiang, and Haibing Guan
+</span>
+<br>
+<span style=""><strong>
+22nd Annual IFIP International Conference on Network and Parallel Computing</strong>
+</span>
+<code style="color: black; background-color: #fafafa; font-size: 0.9em;"><b>CCF-C</b></code>
+
+--------
+
 <code style="color: #ffffff; background-color: #bd666d; font-size: 1.03em;"><b>ASP-DAC 2025</b></code>
 <!-- <code style="color: #376ac3; background-color: #fafafa; font-size: 0.9em;"><b>CCF-C, EDA Top Conf.</b></code> -->
 <!-- <code style="color: #376ac3; background-color: #fafafa; font-size: 0.9em;"><b>CCF-C, `EDA Top Conf`.</b></code> -->
