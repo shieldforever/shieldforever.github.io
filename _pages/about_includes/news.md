@@ -1,6 +1,7 @@
 🔥 News
 -----------
 
+- 2026.12:  🎉 Our paper "USL: A Unified Splatting Language for Efficient Point-Based Neural Rendering" about compilation support for spatial intelligence has been accepted by ASPLOS 2027!
 - 2026.12:  🏆 Won Best Student Paper Award at the 22nd Annual IFIP International Conference on Network and Parallel Computing (NPC 2026)!
 - 2026.11:  🎉 Our paper "[MoG: Exploring Efficient 3D Gaussian Splatting with Mixture of Gaussians via Dynamic Routing](https://arxiv.org/abs/2612.16948)" about memory-efficient 3DGS training on GPUs has been accepted by AAAI 2027!
 - 2026.11:  🏆 Won [Best Research Award](https://www.iccd-conf.com/2026/PhD_Forum.html) of the Student Research Forum (SRF) at the 44th IEEE International Conference on Computer Design (ICCD 2026)!

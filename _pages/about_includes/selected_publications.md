@@ -78,6 +78,22 @@
 
 --------
 
+<code style="color: #ffffff; background-color: #bd666d; font-size: 1.03em;"><b>ASPLOS 2027</b></code>
+<a href="https://www.lihaomin.com" style="color: #224b8d; "><strong>
+  USL: A Unified Splatting Language for Efficient Point-Based Neural Rendering</strong>
+</a>
+<br>
+<span >Zimu Liao=, Ruidong Zhang=, <strong>Haomin Li=</strong>, Kaiming Bian, Jingtao Chen, Fangxin Liu, Hui Wang, Hengjie Li, and Rong Fu
+</span>
+<br>
+<span style=""><strong>
+32nd ACM International Conference on Architectural Support for Programming Languages and Operating Systems</strong>
+</span>
+<code style="color: black; background-color: #fafafa; font-size: 0.9em;"><b>CCF-A</b></code>
+<code style="color: black; background-color: #fafafa; font-size: 0.9em;"><b>Computer Architecture Top Conf.</b></code>
+
+--------
+
 <code style="color: #ffffff; background-color: #bd666d; font-size: 1.03em;"><b>TCAD 2026</b></code>
 <a href="https://ieeexplore.ieee.org/document/11848984" style="color: #224b8d; "><strong> Look Once, Compute Less: A Spatio-Temporal Redundancy-Aware CIM Accelerator for Adaptive BEV Representation </strong>
 </a>

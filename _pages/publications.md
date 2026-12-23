@@ -13,7 +13,7 @@ You can also find my articles on <u><a href="https://scholar.google.com/citation
 
 
 <code style="color: #ffffff; background-color: #bd666d; font-size: 1.03em;"><b>HPCA 2027</b></code>
-<a href="https://ieeexplore.ieee.org/abstract/document/11408575" style="color: #224b8d; "><strong>
+<a href="https://www.lihaomin.com" style="color: #224b8d; "><strong>
   REACT: Exploring Ockham's Razor for Efficient and Accurate 3DGS Compression with GPU-Native Video and Texture Components</strong>
 </a>
 &nbsp;&nbsp;
@@ -83,6 +83,22 @@ You can also find my articles on <u><a href="https://scholar.google.com/citation
 <br>
 <span style=""><strong>
 2025 International Symposium on Computer Architecture</strong>
+</span>
+<code style="color: black; background-color: #fafafa; font-size: 0.9em;"><b>CCF-A</b></code>
+<code style="color: black; background-color: #fafafa; font-size: 0.9em;"><b>Computer Architecture Top Conf.</b></code>
+
+--------
+
+<code style="color: #ffffff; background-color: #bd666d; font-size: 1.03em;"><b>ASPLOS 2027</b></code>
+<a href="https://www.lihaomin.com" style="color: #224b8d; "><strong>
+  USL: A Unified Splatting Language for Efficient Point-Based Neural Rendering</strong>
+</a>
+<br>
+<span >Zimu Liao=, Ruidong Zhang=, <strong>Haomin Li=</strong>, Kaiming Bian, Jingtao Chen, Fangxin Liu, Hui Wang, Hengjie Li, and Rong Fu
+</span>
+<br>
+<span style=""><strong>
+32nd ACM International Conference on Architectural Support for Programming Languages and Operating Systems</strong>
 </span>
 <code style="color: black; background-color: #fafafa; font-size: 0.9em;"><b>CCF-A</b></code>
 <code style="color: black; background-color: #fafafa; font-size: 0.9em;"><b>Computer Architecture Top Conf.</b></code>
